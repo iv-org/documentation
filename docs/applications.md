@@ -20,6 +20,7 @@ Lists of third-party projects that use or support Invidious.
 | [IInvidious](https://www.colino.net/wordpress/en/iinvidious-an-apple-ii-invidious-client/) | An Invidious client for the Apple II.  | [Repository](https://github.com/colinleroy/a2tools) |
 | [Invidious Tizen](https://github.com/lennartschoch/invidious-tizen) | An Invidious client for Samsung Tizen TVs (via TizenBrew) | |
 | [TubeHaus](https://github.com/biolend83/tubehaus) | Self-hosted web front end that looks like classic YouTube, runs next to your own Invidious and adds live streams and live captions. | |
+| [Flickloft](https://github.com/FMGordillo/flickloft) | An Invidious client for Android, Android TV, and Linux, with a self-hosted web version. | [GitHub Releases](https://github.com/FMGordillo/flickloft/releases/latest) |
 
 ### Browser Extensions
 
